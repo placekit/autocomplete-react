@@ -1,6 +1,6 @@
 {
   "name": "@placekit/autocomplete-react",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "author": "PlaceKit <support@placekit.io>",
   "description": "PlaceKit Autocomplete React library",
   "keywords": [
@@ -62,7 +62,7 @@
     "rollup-plugin-copy": "^3.5.0"
   },
   "dependencies": {
-    "@placekit/autocomplete-js": "^2.2.1",
+    "@placekit/autocomplete-js": "^2.2.2",
     "@types/react": "^18.2.58",
     "prop-types": "^15.8.1"
   },
